@@ -1,0 +1,5 @@
+path: .
+train: dataset/images
+val: dataset/images
+names:
+  0: monster

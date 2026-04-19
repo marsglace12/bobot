@@ -1,0 +1,100 @@
+{
+  "window": {
+    "title_contains": "Dofus",
+    "width": 1920,
+    "height": 1080
+  },
+  "combat": {
+    "end_turn_button": [0, 0],
+    "end_turn_key": "space",
+    "initiative_list_region": [0, 150, 180, 850],
+    "grid_region": [200, 100, 1700, 950],
+    "coord_region": [0, 0, 400, 90],
+    "monster_border_color_hsv_low": [0, 120, 100],
+    "monster_border_color_hsv_high": [15, 255, 255],
+    "action_delay": 0.6,
+    "turn_wait_timeout": 45,
+    "between_attack_delay": 0.8,
+    "ready_button": [0, 0],
+    "yolo_scan_attempts": 4,
+    "yolo_scan_interval": 0.6,
+    "fourbe_spell_delay": 1.2,
+    "fourbe_repeat_every": 7,
+    "aggression_idle_turns": 2,
+    "tremblement_pos": [0, 0],
+    "vent_empoisonne_pos": [0, 0],
+    "puissance_sylvestre_pos": [0, 0],
+    "set_combat_pos": [0, 0],
+    "set_pm_pos": [0, 0],
+    "click_sequence_end_delay": 0.3,
+    "spell_sample_radius": 12,
+    "spell_min_sat": 100,
+    "spell_min_val": 130,
+    "spell_available_min_vivid_ratio": 0.25,
+    "my_turn_orange_pixels": 500,
+    "my_turn_orange_margin": 20,
+    "sprite_min_distance": 40,
+    "sprite_base_y_offset": 20,
+    "in_range_blue_hsv_low": [100, 80, 60],
+    "in_range_blue_hsv_high": [120, 200, 150],
+    "in_range_min_pixels": 30,
+    "in_range_min_blue_total": 50,
+    "enemy_in_range_radius": 12,
+    "range_display_wait": 0.5,
+    "neutral_mouse_x": 50,
+    "neutral_mouse_y": 50,
+    "neutral_mouse_wait": 0.3,
+    "not_my_turn_timeout": 60,
+    "action_move_duration": 0.15,
+    "action_pre_click_delay": 0.2,
+    "action_post_spell_delay": 0.3,
+    "action_post_hit_delay": 0.7
+  },
+  "loot": {
+    "close_button": [0, 0],
+    "window_template": "data/templates/ui/loot_window.png",
+    "wait_timeout": 8
+  },
+  "navigation": {
+    "map_load_wait": 2.0,
+    "between_click_delay": 0.3,
+    "recall_potion_slot": [0, 0],
+    "recall_wait": 3.0
+  },
+  "bank": {
+    "deposit_all_button": [0, 0],
+    "close_button": [0, 0],
+    "interaction_wait": 1.5
+  },
+  "dungeon": {
+    "rooms_order": [],
+    "nav_to_dungeon": "",
+    "nav_to_bank": "",
+    "nav_from_bank_to_dungeon": ""
+  },
+  "templates": {
+    "placement_screen": "data/templates/ui/placement_screen.png",
+    "in_combat": "data/templates/ui/in_combat.png",
+    "my_turn": "data/templates/ui/my_turn.png",
+    "attack_button": "data/templates/ui/attack_button.png",
+    "levelup": "data/templates/ui/levelup.png",
+    "game_menu": "data/templates/ui/game_menu.png"
+  },
+  "game_menu": {
+    "cancel_button": [0, 0]
+  },
+  "levelup": {
+    "close_button": [0, 0]
+  },
+  "timing": {
+    "click_duration": 0.05,
+    "post_click_delay": 0.15,
+    "loop_sleep": 0.5
+  },
+  "yolo": {
+    "model_path": "data/yolo/model/best.pt",
+    "confidence": 0.5,
+    "epochs": 50,
+    "imgsz": 640
+  }
+}

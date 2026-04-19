@@ -1,0 +1,9 @@
+pyautogui
+opencv-python
+pillow
+pywin32
+numpy
+pynput
+keyboard
+pytesseract
+ultralytics
